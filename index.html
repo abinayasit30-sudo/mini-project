@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5fbff">
+  <meta name="description" content="Find your next great escape with Roamly. Explore beautiful destinations and beginner-friendly travel packages.">
+  <title>Roamly — Find your kind of somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Roamly home"><span class="brand-mark" aria-hidden="true">r.</span>roamly<span class="brand-period">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#destinations">Destinations</a>
+        <a class="nav-link" href="#packages">Packages</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Plan my trip <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Sunlit tropical coastline with turquoise water"></div>
+      <div class="hero-content container">
+        <span class="eyebrow hero-eyebrow"><span class="sparkle" aria-hidden="true">✳</span> YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1 id="hero-title">Find your kind<br>of <span>somewhere.</span></h1>
+        <p>Big views, little moments, and stories you'll tell for years. Your next great escape is closer than you think.</p>
+        <a class="button button-coral" href="#destinations">Explore destinations <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-avatars" aria-hidden="true"><i>M</i><i>A</i><i>J</i></span><span>Loved by <strong>2,400+</strong> happy travellers</span></div>
+      </div>
+      <div class="hero-sticker" aria-label="Good trips, good stories"><span aria-hidden="true">✳</span><span>GOOD TRIPS<br>GOOD STORIES</span></div>
+      <a class="scroll-hint" href="#destinations"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro section-pad" aria-labelledby="intro-title">
+      <div class="container intro-inner">
+        <span class="eyebrow">A LITTLE LESS PLANNING, A LOT MORE LIVING</span>
+        <h2 id="intro-title">The world is big.<br><span>Let's make it feel easy.</span></h2>
+        <p>First trip or fifteenth, we're here to help you find the place that feels like <em>you</em>—without the overwhelm.</p>
+        <div class="stats">
+          <div><strong>40<span>+</span></strong><small>handpicked places</small></div>
+          <div><strong>2.4<span>k</span></strong><small>happy travellers</small></div>
+          <div><strong>4.9<span>/5</span></strong><small>average trip rating</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations section-pad" id="destinations" aria-labelledby="destinations-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A FEW PLACES TO FALL FOR</span>
+            <h2 id="destinations-title">Where to <span>next?</span></h2>
+          </div>
+          <p>Little-known corners, bucket-list classics.<br>Take your pick.</p>
+        </div>
+        <div class="search-wrap">
+          <label class="search-box" for="destination-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="destination-search" type="search" placeholder="Search a destination..." autocomplete="off">
+            <span class="search-shortcut" aria-hidden="true">⌘ K</span>
+          </label>
+          <span class="results-count" id="results-count" aria-live="polite"></span>
+        </div>
+        <div class="destination-grid" id="destination-grid">
+          <article class="destination-card" data-destination="amalfi coast italy europe seaside">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?auto=format&fit=crop&w=900&q=85" alt="Colourful houses perched above the Amalfi coastline" loading="lazy"><span class="card-tag">SLOW & SUNNY</span><button class="save-button" type="button" aria-label="Save Amalfi Coast to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Amalfi Coast</h3><span class="location">↗ Italy, Europe</span></div><span class="card-rating">★ 4.9</span></div>
+            <p>Cliffside villages, lemon groves, and nowhere else to be.</p>
+          </article>
+          <article class="destination-card" data-destination="kyoto japan asia culture">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Traditional Kyoto street framed by historic wooden buildings" loading="lazy"><span class="card-tag">CULTURE FIX</span><button class="save-button" type="button" aria-label="Save Kyoto to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Kyoto</h3><span class="location">↗ Japan, Asia</span></div><span class="card-rating">★ 4.8</span></div>
+            <p>Temple mornings, lantern-lit lanes, and the best bowl of ramen.</p>
+          </article>
+          <article class="destination-card" data-destination="bali indonesia asia island beach">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Tropical Balinese temple surrounded by lush greenery" loading="lazy"><span class="card-tag">ISLAND TIME</span><button class="save-button" type="button" aria-label="Save Bali to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Bali</h3><span class="location">↗ Indonesia, Asia</span></div><span class="card-rating">★ 4.9</span></div>
+            <p>Jungle swims, slow breakfasts, and sunsets that show off.</p>
+          </article>
+          <article class="destination-card" data-destination="santorini greece europe island">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=85" alt="Whitewashed Santorini buildings overlooking the blue Aegean Sea" loading="lazy"><span class="card-tag">POSTCARD PRETTY</span><button class="save-button" type="button" aria-label="Save Santorini to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Santorini</h3><span class="location">↗ Greece, Europe</span></div><span class="card-rating">★ 4.8</span></div>
+            <p>Blue domes, warm evenings, and one more dip before dinner.</p>
+          </article>
+          <article class="destination-card" data-destination="cape town south africa africa mountains">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=900&q=85" alt="Table Mountain rising above Cape Town and the coastline" loading="lazy"><span class="card-tag">BIG OUTDOORS</span><button class="save-button" type="button" aria-label="Save Cape Town to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Cape Town</h3><span class="location">↗ South Africa, Africa</span></div><span class="card-rating">★ 4.9</span></div>
+            <p>Mountain mornings, a little city buzz, and ocean for days.</p>
+          </article>
+          <article class="destination-card" data-destination="marrakech morocco africa culture">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=900&q=85" alt="Warm terracotta buildings in the medina of Marrakech" loading="lazy"><span class="card-tag">SENSES ON</span><button class="save-button" type="button" aria-label="Save Marrakech to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Marrakech</h3><span class="location">↗ Morocco, Africa</span></div><span class="card-rating">★ 4.7</span></div>
+            <p>Spice-scented souks, hidden courtyards, and mint tea breaks.</p>
+          </article>
+          <article class="destination-card" data-destination="lisbon portugal europe city">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=900&q=85" alt="Lisbon's colourful neighbourhoods and classic tram" loading="lazy"><span class="card-tag">CITY SUNSHINE</span><button class="save-button" type="button" aria-label="Save Lisbon to favourites" aria-pressed="false">♡</button></div>
+            <div class="card-info"><div><h3>Lisbon</h3><span class="location">↗ Portugal, Europe</span></div><span class="card-rating">★ 4.8</span></div>
+            <p>Tile-lined streets, ocean air, and one more pastel de nata.</p>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No places found just yet. Try another name!</p>
+      </div>
+    </section>
+
+    <section class="packages section-pad" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">GOOD PLANS, ZERO GUESSWORK</span>
+            <h2 id="packages-title">A trip that <span>fits you.</span></h2>
+          </div>
+          <p>All the good stuff, thoughtfully bundled.<br>Just bring your sense of adventure.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-top"><span class="package-icon" aria-hidden="true">☼</span><span class="package-label">FOR THE SUN SEEKER</span></div>
+            <h3>Island Slowdown</h3>
+            <p class="package-description">Trade your to-do list for salt air, slow mornings, and a place by the water.</p>
+            <div class="package-meta"><span>◷ &nbsp;6 days / 5 nights</span><span>⌖ &nbsp;Bali, Indonesia</span></div>
+            <div class="package-bottom"><p>From <strong>$949</strong> <span>/ person</span></p><a href="#contact" class="package-link" aria-label="Ask about Island Slowdown">↗</a></div>
+          </article>
+          <article class="package-card package-featured">
+            <span class="popular-badge">A CROWD FAVOURITE</span>
+            <div class="package-top"><span class="package-icon" aria-hidden="true">✳</span><span class="package-label">FOR THE CULTURE COLLECTOR</span></div>
+            <h3>Little Kyoto Escape</h3>
+            <p class="package-description">Lantern-lit lanes, local flavours, and a fresh perspective around every corner.</p>
+            <div class="package-meta"><span>◷ &nbsp;5 days / 4 nights</span><span>⌖ &nbsp;Kyoto, Japan</span></div>
+            <div class="package-bottom"><p>From <strong>$1,249</strong> <span>/ person</span></p><a href="#contact" class="package-link" aria-label="Ask about Little Kyoto Escape">↗</a></div>
+          </article>
+          <article class="package-card">
+            <div class="package-top"><span class="package-icon" aria-hidden="true">☾</span><span class="package-label">FOR THE CITY WANDERER</span></div>
+            <h3>Morocco Unfolded</h3>
+            <p class="package-description">A colourful adventure through winding souks and quiet desert skies.</p>
+            <div class="package-meta"><span>◷ &nbsp;7 days / 6 nights</span><span>⌖ &nbsp;Marrakech, Morocco</span></div>
+            <div class="package-bottom"><p>From <strong>$1,099</strong> <span>/ person</span></p><a href="#contact" class="package-link" aria-label="Ask about Morocco Unfolded">↗</a></div>
+          </article>
+        </div>
+        <p class="package-disclaimer">Prices are starting estimates, per person, based on double occupancy. Let's find the right fit.</p>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="contact-decoration" aria-hidden="true">✳</div>
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <span class="eyebrow">YOUR DAYDREAM LOOKS GOOD ON YOU</span>
+          <h2 id="contact-title">Let's make<br>it <span>happen.</span></h2>
+          <p>Tell us what you're dreaming about. A real human travel lover will help you figure out the rest.</p>
+          <div class="contact-promise"><span aria-hidden="true">♡</span><span>No pressure, no spam.<br><strong>Just really good trip ideas.</strong></span></div>
+        </div>
+        <form class="enquiry-form" id="enquiry-form" novalidate>
+          <h3>Start with a little hello</h3>
+          <p class="form-intro">We'll be in touch within one business day.</p>
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Alex Morgan" autocomplete="name" required minlength="2">
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="destination">Where are you dreaming of?</label>
+            <select id="destination" name="destination" required>
+              <option value="" disabled selected>Pick a destination</option>
+              <option value="Amalfi Coast">Amalfi Coast, Italy</option>
+              <option value="Kyoto">Kyoto, Japan</option>
+              <option value="Bali">Bali, Indonesia</option>
+              <option value="Santorini">Santorini, Greece</option>
+              <option value="Cape Town">Cape Town, South Africa</option>
+              <option value="Marrakech">Marrakech, Morocco</option>
+              <option value="Lisbon">Lisbon, Portugal</option>
+              <option value="Not sure yet">I'm still deciding</option>
+            </select>
+            <span class="field-error" id="destination-error"></span>
+          </div>
+          <button class="button button-coral submit-button" type="submit">Send my enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <p class="privacy-note">By sending this, you're happy for us to reply about your trip. Easy to opt out anytime.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">r.</span>roamly<span class="brand-period">.</span></a>
+      <p>Made for the places that stay with you. <span aria-hidden="true">♡</span></p>
+      <a class="back-top" href="#home">Back to the top ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2025 Roamly Travel Co.</span><span>Go somewhere. Feel something.</span></div>
+  </footer>
+</body>
+</html>
